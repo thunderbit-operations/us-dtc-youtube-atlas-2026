@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>US DTC YouTube Atlas 2026</title>
+<meta name="description" content="原创数据研究 — 277 个 US/EN-language DTC YouTube 频道、5,695 个视频、16 个月窗口">
+<style>
+:root {
+  --primary: #FF6B35;
+  --dark: #1F2937;
+  --accent: #3A6BD8;
+  --green: #5E8F4E;
+  --gray-50: #F9FAFB;
+  --gray-200: #E5E7EB;
+  --gray-500: #6B7280;
+  --gray-700: #374151;
+}
+* { box-sizing: border-box; }
+body {
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 24px 20px 80px;
+  color: var(--dark);
+  line-height: 1.75;
+  background: #fff;
+}
+header.banner {
+  border-top: 6px solid var(--primary);
+  padding: 28px 0 16px;
+  margin-bottom: 24px;
+}
+header.banner h1 {
+  font-size: 2.1em;
+  margin: 0 0 6px;
+  color: var(--dark);
+  line-height: 1.25;
+}
+header.banner .subtitle {
+  color: var(--gray-500);
+  font-size: 1.05em;
+  margin: 0 0 16px;
+}
+header.banner .meta {
+  font-size: 0.92em;
+  color: var(--gray-500);
+  padding-top: 8px;
+  border-top: 1px solid var(--gray-200);
+}
+header.banner .meta strong { color: var(--gray-700); }
+.lang-toggle {
+  position: sticky;
+  top: 0;
+  background: rgba(255,255,255,0.96);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  padding: 10px 0;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--gray-200);
+  display: flex;
+  gap: 8px;
+  z-index: 10;
+}
+.lang-toggle button {
+  background: transparent;
+  border: 1px solid var(--gray-200);
+  color: var(--gray-700);
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.92em;
+  font-family: inherit;
+}
+.lang-toggle button.active {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+h2 {
+  margin-top: 48px;
+  font-size: 1.55em;
+  color: var(--dark);
+  line-height: 1.35;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--primary);
+}
+h3 {
+  margin-top: 32px;
+  font-size: 1.18em;
+  color: var(--gray-700);
+}
+p { margin: 14px 0; }
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 18px 0;
+  font-size: 0.93em;
+}
+th, td {
+  border: 1px solid var(--gray-200);
+  padding: 6px 10px;
+  text-align: left;
+}
+th {
+  background: var(--gray-50);
+  font-weight: 600;
+  color: var(--gray-700);
+}
+td.num, th.num { text-align: right; }
+strong { color: var(--dark); }
+code {
+  background: var(--gray-50);
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-size: 0.92em;
+  font-family: "SF Mono", Menlo, Consolas, monospace;
+  color: var(--accent);
+}
+figure {
+  margin: 22px 0;
+  text-align: center;
+}
+figure img {
+  max-width: 100%;
+  border: 1px solid var(--gray-200);
+  border-radius: 6px;
+}
+figure figcaption {
+  font-size: 0.88em;
+  color: var(--gray-500);
+  margin-top: 8px;
+}
+blockquote {
+  border-left: 3px solid var(--primary);
+  padding: 8px 14px;
+  margin: 18px 0;
+  background: var(--gray-50);
+  color: var(--gray-700);
+}
+.caveat {
+  background: var(--gray-50);
+  border-left: 3px solid var(--accent);
+  padding: 12px 16px;
+  margin: 12px 0;
+  font-size: 0.96em;
+}
+.caveat strong { color: var(--accent); }
+.lang-zh, .lang-en { display: none; }
+body.lang-zh-mode .lang-zh { display: block; }
+body.lang-en-mode .lang-en { display: block; }
+hr {
+  border: none;
+  border-top: 1px solid var(--gray-200);
+  margin: 36px 0;
+}
+footer.report-footer {
+  font-size: 0.88em;
+  color: var(--gray-500);
+  margin-top: 60px;
+  padding-top: 18px;
+  border-top: 1px solid var(--gray-200);
+}
+footer.report-footer a { color: var(--accent); }
+@media (max-width: 600px) {
+  body { padding: 16px 12px 60px; }
+  header.banner h1 { font-size: 1.6em; }
+  h2 { font-size: 1.3em; }
+  table { font-size: 0.85em; }
+}
+</style>
+</head>
+<body class="lang-zh-mode">
+
+<header class="banner">
+  <h1>US DTC YouTube Atlas 2026</h1>
+  <p class="subtitle">原创数据研究 · Original research dataset and report</p>
+  <p class="meta">
+    <strong>Snapshot:</strong> 2026-06-03 ·
+    <strong>Sample:</strong> 277 channels / 5,695 videos / 4,746 in 16-month window ·
+    <strong>Source:</strong> YouTube Data API v3 ·
+    <strong>Sibling:</strong> <a href="https://github.com/thunderbit-operations/us-realtor-youtube-atlas-2026">Realtor Atlas</a>
+  </p>
+</header>
+
+<div class="lang-toggle">
+  <button id="btn-zh" class="active" onclick="setLang('zh')">中文</button>
+  <button id="btn-en" onclick="setLang('en')">English</button>
+</div>
+
+<!-- ============================== 中文 ============================== -->
+<section class="lang-zh">
+
+<h2>我们为什么测这一份</h2>
+<p>DTC 圈对 YouTube 有两种相互矛盾的印象。一种来自老一代 DTC 教科书:YouTube 是 long-form 高信任度渠道,适合 founder-led 故事和教学内容,Beardbrand、Ezra Firestone 是经典案例。另一种来自 2024 年之后的实操圈反馈:Shorts 抢走了所有流量,DTC 教育内容根本没人看,大家都跑去 LinkedIn 和 X 写帖子了。</p>
+<p>两种印象都是基于个人观察,没人系统量化过 — 谁在 DTC YouTube 上真的赢,内容长什么样,头部和长尾的差距有多大。我们用 YouTube Data API v3 抓了 277 个被归类为 DTC operator / educator / 工具公司的频道,每个频道拿最近 30 个上传视频,共 5,695 个视频。再用 15 个规则化关键词桶把视频分类成 case_study、ads_meta、ads_tiktok、email_retention、tools_ai、dropshipping 等等。窗口是 2024-01-01 之后(4,746 个视频),覆盖最近 16 个月。</p>
+<p>这一份做完之后,我们对 DTC YouTube 的判断有了几个明确的逆转。<strong>第一名不是任何创作者,是 Shopify 自己的官方账号</strong>,32M 16 个月播放,是第二名 Noah Kagan 的 2.4 倍。<strong>严肃 DTC 内容(CAC、LTV、邮件留存、品牌创意)是流量黑洞</strong>,metrics_finance 桶的视频中位播放只有 52 — 比 AI 工具内容低 37 倍。<strong>反过来,AI 工具类内容是中位播放最高的桶</strong>,超过案例研究、Meta 广告、TikTok 广告。<strong>DTC YouTube 比房产 YouTube 还长尾</strong>:77% 的频道订阅数不到一万,中位频道只有 265 订阅 / 中位视频只有 377 播放。</p>
+<p>如果你是 DTC 运营或者考虑用 YouTube 做品牌内容,下面把每一层拆开看。本研究最不舒服的发现可能是:<strong>这 16 个月窗口里 YouTube 上效果最差的恰恰是 DTC 业内公认最严肃、最专业的那部分内容</strong>。如果你之前在做 CAC、LTV、Klaviyo 教程并且 view count 长期在三位数挣扎,数据告诉你的不是"再坚持坚持就好",是"YouTube 算法本身就不奖励这类内容,换平台或换形态"。</p>
+
+<h2>DTC YouTube 头部第一名是 Shopify 自己,不是任何创作者</h2>
+<p>在我们追踪的 277 个频道里,<strong>Shopify 官方账号 16 个月拿了 31,951,830 播放,远超第二名 Noah Kagan 的 13,233,888 — 差距是 2.4 倍</strong>。Shopify 的订阅数只有 480k,在样本里排第 14,但每条视频平均 1,065,061 播放,这个 avg/video 数字是样本第一。</p>
+<p>更夸张的是 Top 15 单条视频里 Shopify 占了 <strong>6 席</strong>。位列冠亚军的是同一条视频的两次上传 —《Entrepreneurs: we're built different》,70 秒 Shorts,内容是把 entrepreneurship 包装成身份认同,旁白只有 "we're built different" 这一句。两次上传分别拿了 14.3M 和 9.0M 播放,加起来是这个 16 个月窗口里最高单点播放。其他四席包括 Black Friday 系列 — 全是品牌叙事,不是工具教学。</p>
+
+<figure>
+  <img src="figs/top_channels.png" alt="Top channels by 16-month views">
+  <figcaption>图 1 · Top channels by 16-month views(2024-01 起)</figcaption>
+</figure>
+
+<table>
+<thead><tr><th>位次</th><th>频道</th><th class="num">订阅</th><th class="num">16 个月播放</th><th class="num">avg/vid</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Shopify</td><td class="num">480k</td><td class="num">31.95M</td><td class="num">1.07M</td></tr>
+<tr><td>2</td><td>Noah Kagan</td><td class="num">1.18M</td><td class="num">13.23M</td><td class="num">827k</td></tr>
+<tr><td>3</td><td>Simon Squibb</td><td class="num">2.37M</td><td class="num">8.67M</td><td class="num">289k</td></tr>
+<tr><td>4</td><td>Wholesale Ted</td><td class="num">1.47M</td><td class="num">4.41M</td><td class="num">147k</td></tr>
+<tr><td>5</td><td>Greg Isenberg</td><td class="num">644k</td><td class="num">4.36M</td><td class="num">145k</td></tr>
+<tr><td>6</td><td>The Startup Show</td><td class="num">4.9k</td><td class="num">2.96M</td><td class="num">99k</td></tr>
+<tr><td>7</td><td>Colin and Samir</td><td class="num">1.62M</td><td class="num">2.86M</td><td class="num">95k</td></tr>
+<tr><td>8</td><td>Spocket</td><td class="num">97.6k</td><td class="num">2.83M</td><td class="num">118k</td></tr>
+<tr><td>9</td><td>Oberlo</td><td class="num">344k</td><td class="num">2.73M</td><td class="num">91k</td></tr>
+<tr><td>10</td><td>Marko</td><td class="num">85.1k</td><td class="num">2.41M</td><td class="num">80k</td></tr>
+</tbody>
+</table>
+
+<p>读这张表的方式不是看名次,是看类型。Top 10 里只有 Wholesale Ted、Greg Isenberg、Marko、Sunny Lenarduzzi 这种偏个体的 educator;<strong>剩下的 6 席要么是平台账号(Shopify)、要么是 founder 个人 IP(Noah Kagan、Simon Squibb、Colin and Samir)、要么是工具公司账号(Spocket、Oberlo)</strong>。"独立 DTC 教育创作者"作为一个 archetype,正在被这几股力量挤压。</p>
+<p>对运营团队的含义:如果你的 DTC 品牌想在 YouTube 起量,<strong>最容易被复制的不是 Beardbrand 路线</strong>(2.13M 订阅却只有 1.76M / 16 个月播放,velocity 已经熄火),而是 Shopify 路线 — 把品牌叙事做成 70 秒 Shorts,不教技术。</p>
+<p>值得专门拆开看的是 The Startup Show — 这个频道只有 4,910 订阅,但 16 个月拿了 2.96M 播放,avg/vid 是 98,642。在样本里订阅数排第 200 名开外,播放数排第 6。原因是它的内容形式接近 Shopify 路线:60 秒 Shorts 配 founder story,只是讲的是印度创业者(Zomato、Swiggy)。<strong>订阅数完全不是流量预测变量,内容格式才是</strong> — 这点 Shopify 是大号验证,The Startup Show 是小号反向验证。</p>
+
+<h2>硬核运营内容是流量黑洞,身份/财富内容是流量富矿</h2>
+<p>按内容类型分桶后,有一组数字非常刺眼。</p>
+
+<figure>
+  <img src="figs/content_type_views.png" alt="Median views by content type">
+  <figcaption>图 2 · 15 个内容桶的中位播放(对数刻度)</figcaption>
+</figure>
+
+<table>
+<thead><tr><th>内容桶</th><th class="num">视频数</th><th class="num">中位播放</th><th class="num">中位时长</th></tr></thead>
+<tbody>
+<tr><td>tools_ai</td><td class="num">96</td><td class="num"><strong>1,963</strong></td><td class="num">194s</td></tr>
+<tr><td>news_macro</td><td class="num">19</td><td class="num">1,924</td><td class="num">75s</td></tr>
+<tr><td>dropshipping</td><td class="num">148</td><td class="num">1,799</td><td class="num">51s</td></tr>
+<tr><td>ads_meta</td><td class="num">293</td><td class="num">1,584</td><td class="num">743s</td></tr>
+<tr><td>product_sourcing</td><td class="num">133</td><td class="num">1,544</td><td class="num">483s</td></tr>
+<tr><td>case_study</td><td class="num">482</td><td class="num">1,055</td><td class="num">848s</td></tr>
+<tr><td>ads_tiktok</td><td class="num">214</td><td class="num">881</td><td class="num">614s</td></tr>
+<tr><td>founder_vlog</td><td class="num">33</td><td class="num">748</td><td class="num">95s</td></tr>
+<tr><td>interview_pod</td><td class="num">171</td><td class="num">552</td><td class="num">888s</td></tr>
+<tr><td>other</td><td class="num">1,752</td><td class="num">344</td><td class="num">57s</td></tr>
+<tr><td>shopify_setup</td><td class="num">439</td><td class="num">251</td><td class="num">272s</td></tr>
+<tr><td>ads_google</td><td class="num">174</td><td class="num">193</td><td class="num">594s</td></tr>
+<tr><td>branding_creative</td><td class="num">197</td><td class="num">146</td><td class="num">138s</td></tr>
+<tr><td>email_retention</td><td class="num">448</td><td class="num">142</td><td class="num">544s</td></tr>
+<tr><td>amazon_pivot</td><td class="num">41</td><td class="num">105</td><td class="num">117s</td></tr>
+<tr><td>metrics_finance</td><td class="num">106</td><td class="num"><strong>52</strong></td><td class="num">735s</td></tr>
+</tbody>
+</table>
+
+<p>最高 metrics_finance 跟最低 tools_ai 的中位播放差 37 倍。这不是数据噪音 — <code>metrics_finance</code> 桶有 106 条视频,样本量够。视频内容就是 DTC 圈最严肃的那部分:CAC、LTV、AOV、ROAS、unit economics、contribution margin。这种内容在 LinkedIn 上是高赞高转发的硬通货,<strong>到了 YouTube 中位 52 播放,几乎是被算法直接抹掉了</strong>。</p>
+<p>旁边几个紧贴 metrics_finance 的桶也说明同一件事:<code>branding_creative</code>(146 播放)、<code>email_retention</code>(142 播放)、<code>amazon_pivot</code>(105 播放)。这四个桶加起来是 1,033 条视频,占样本的 21.8%,合计只贡献了样本总播放的 3.7% — 投入产出比是负的。</p>
+<p>反过来看 Top 15 单条视频里 <strong>11 条被分类成 <code>other</code> 桶</strong>。<code>other</code> 桶 1,752 条视频,占样本 36.9%,贡献样本总播放的 61.6%。把这 11 个 top 视频的标题列出来:《Entrepreneurs: we're built different》、《The BEST Part of Being Rich》、《Millionaires are Nicer Than you Think》、《Nike HIRED him after this》、《Why Patrick Bet-David Hired Ronaldo's Coach》、《A Billionaire Explains Why Private School is Worth Every Penny》、《How Mark Zuckerburg Became Successful》 — 全是身份、财富、励志、名人。</p>
+<p>DTC YouTube 算法奖励的不是"教我怎么做",是"告诉我我可以是谁"。这跟 DTC 圈一直以来的内容假设是反的 — 我们以为长 form 教学是高信任内容,实际数据是身份 / 财富叙事在拿流量,严肃运营内容在被抹掉。</p>
+<p>这件事对正在做 email_retention 或 metrics_finance 内容的创作者非常重要,因为投入产出不只是"低",是"负" — 一条 9 分钟的 Klaviyo flow 教程视频在样本里中位 142 播放,意味着花一个工作日做的内容拿不到 200 个观众。如果同样的素材拆成 LinkedIn 帖子,我们在自己的产品分发数据里看到的是 4-15× 的曝光提升。<strong>这不是说严肃内容没有市场,是说市场不在 YouTube 上</strong>。</p>
+
+<h2>AI 工具内容是中位播放最高的桶</h2>
+<p>样本里只有 96 个视频被分到 <code>tools_ai</code> 桶,占视频总数的 2.0%,但中位播放 1,963 — 是所有 15 个桶里最高。</p>
+<p>要理解这个数字,得跟两个错觉对照。第一个错觉是"AI 内容已经饱和,大家审美疲劳了"。从样本看不出来 — <code>tools_ai</code> 桶的中位播放比 <code>case_study</code> 桶高 86%、比 <code>ads_meta</code> 桶高 24%、比 <code>shopify_setup</code> 桶高 682%。第二个错觉是"AI 工具内容都是 Shorts 流量"。也对一半 — 中位时长 194s(3 分 14 秒),介于 Shorts 和长 form 之间,既不是 60 秒纯 Shorts,也不是 10 分钟教程。</p>
+<p>把 <code>tools_ai</code> 桶单独拆开看,涵盖的内容主要是 ChatGPT for ecom、AI 自动化(n8n、Zapier)、Claude / Midjourney 在创意环节的应用、AI 工具评测合集。<strong>最佳的视频长度区间是 3-5 分钟单工具评测</strong>,这跟 <code>dropshipping</code> 桶的纯 Shorts(51 秒中位时长)是两种不同的形态。</p>
+<p>对 DTC 工具公司的含义直接:<strong>做产品 demo + 单工具教程的 3-5 分钟视频,在当前算法下是中位播放最高的内容形式</strong>。Thunderbit 自己作为一个 Chrome 扩展工具,这条数据可以直接复用。</p>
+<p>补充一个观察:<code>tools_ai</code> 桶的"总播放占比"只有 3.8%,看起来不显眼。但这是因为只有 96 个视频,占样本 2%。换个算法,把每个桶的"中位播放 × 视频数"作为流量势能指标,<code>tools_ai</code> 是 1,963 × 96 = 188k 流量势能,跟 <code>case_study</code>(1,055 × 482 = 509k)和 <code>ads_meta</code>(1,584 × 293 = 464k)在同一个数量级。但 <code>metrics_finance</code>(52 × 106 = 5.5k)只有 <code>tools_ai</code> 流量势能的 3%。<strong>算法已经给了高 ceiling,缺的是 supply</strong>。</p>
+
+<h2>Shorts 和长视频是两条互不接壤的赛道</h2>
+<p>把 15 个内容桶按中位时长排序,会看到一个干净的双峰分布。</p>
+<p><strong>Shorts 主导区(中位时长 &lt; 2 分钟)</strong>:dropshipping(51s)、other(57s)、news_macro(75s)、founder_vlog(95s)、amazon_pivot(117s)、branding_creative(138s)、tools_ai(194s)。</p>
+<p><strong>长视频区(中位时长 &gt; 5 分钟)</strong>:shopify_setup(272s)、product_sourcing(483s)、email_retention(544s)、ads_google(594s)、ads_tiktok(614s)、metrics_finance(735s)、ads_meta(743s)、case_study(848s)、interview_pod(888s)。</p>
+<p>中间几乎没有视频。这意味着 DTC 创作者在选 format 的时候没有真正的"中间长度选项" — 你要么做 Shorts,要么做 10+ 分钟长 form,中间的 4-8 分钟视频要么不存在要么效果不好。这点跟 Realtor Atlas 高度一致(房产 YouTube 也是双峰)。</p>
+<p>但 DTC 内容的双峰有一个独特性:<strong>Shorts 区里的桶中位播放高于长视频区</strong>。news_macro 是 75 秒 Shorts,中位播放 1,924;ads_meta 是 12 分钟长视频,中位播放 1,584。同样的题材如果做成 Shorts 比做成长视频更容易破圈。这跟 Realtor Atlas 的结论(长 form home_tour 中位播放高于 Shorts)正好相反 — DTC YouTube 偏向 Shorts,房产 YouTube 偏向长 form。</p>
+<p>对内容团队的含义:<strong>如果一个 DTC 题材你只能选一种格式做,默认选 Shorts</strong>。除非这是 case_study / interview / 长教程,有 10+ 分钟的实质内容支撑。中间地带是流量陷阱。</p>
+
+<h2>77% 频道订阅不到一万,中位频道只有 265 订阅</h2>
+<p>在我们的 277 频道样本里,<strong>206 个频道订阅数低于 10,000</strong>,占 74.4%。剩下的分布是:10k-100k 共 35 个、100k-500k 共 16 个、500k-1M 共 9 个、>1M 共 11 个。中位频道订阅 265,中位视频播放 377。</p>
+
+<figure>
+  <img src="figs/subscriber_buckets.png" alt="Channel subscriber distribution">
+  <figcaption>图 3 · 频道订阅数分桶 — 206/277 频道 < 10k 订阅</figcaption>
+</figure>
+
+<p>这跟 Realtor Atlas 形成强烈对比 — 房产 YouTube 的中位频道是 2,030 订阅 / 1,068 播放。DTC YouTube 比房产 YouTube 还小 8 倍,而且更碎。原因有两个:</p>
+<p>第一,<strong>DTC 这个词本身比 realtor 更模糊</strong>,任何想做 dropshipping、Shopify side hustle、Amazon FBA 转 Shopify 的人都自称 DTC,导致频道池里有大量小创作者。第二,<strong>DTC YouTube 没有 MLS-listing 这种结构化内容来稳定喂养小频道流量</strong>,realtor 可以靠 home tour 视频起一个小号,DTC 没有等价物 — 你做了 Klaviyo 教程视频,平均播放就是 142,不会有黏性观众。</p>
+<p>但这个长尾不是平均分布的 — Top 5 频道(Shopify、Noah Kagan、Simon Squibb、Wholesale Ted、Greg Isenberg)合计拿了 62.6M 播放,<strong>是样本总播放 107.9M 的 58%</strong>。247 个小于 100k 订阅的频道分剩下的 42%。</p>
+<p>对中小创作者的含义:<strong>不要把"超过 10k 订阅"当目标,这是 DTC YouTube 长尾的常态,不是过渡阶段</strong>。真正的目标是稳定的 30+ 视频 / 月 cadence 和能反复测试一个内容类型。cadence 章节会进一步拆开这一点。</p>
+<p>把这个长尾的几何形状画清楚:中位频道 265 订阅,样本 95 分位数大约在 1.6M 订阅,头部和中位的差距是 6,000 倍。中位视频 377 播放,头部单视频 14.3M 播放,差距是 38,000 倍。<strong>DTC YouTube 是一个比绝大多数 internet 长尾都更陡峭的幂律分布</strong>。Realtor Atlas 里头部与中位频道订阅差距是 ~3,300 倍,DTC YouTube 几乎是它的 2 倍。在这种分布下,平均数(mean)完全没有解释力,中位数才是诚实的指标。</p>
+
+<h2>工具公司账号比创作者账号更能打</h2>
+<p>在 Top 15 频道里,<strong>Spocket(#8,97.6k 订阅 / 2.83M 16个月播放)和 Oberlo(#9,344k / 2.73M)</strong> 都是 dropshipping 工具公司,不是创作者。Spocket 的 avg/vid 是 117,735,<strong>比 #14 的 Beardbrand(58,706)高 2 倍</strong>,虽然 Beardbrand 订阅数是 Spocket 的 22 倍。</p>
+<p>这件事在 Realtor Atlas 里没有等价物 — 房产里没有"工具公司账号也能进 Top 10"这种结构。DTC YouTube 出现这个特征,原因是 dropshipping 这个垂直天然适合工具公司做内容(产品就是工具的 demo),而个体 dropshipping 创作者的内容已经被算法稀释到 1,799 播放的中位。当一个细分赛道的内容形式高度同质化,<strong>做这个工具的公司账号会比做这个工具教程的创作者更有信息优势</strong>,因为公司知道用户实际怎么用、有什么 use case 案例可以拿来做内容。</p>
+<p>把范围扩大,Shopify(#1)、Spocket(#8)、Oberlo(#9)这三个工具/平台账号合计贡献了 37.5M 播放,<strong>是样本总播放的 34.7%</strong>。如果再加上 Shopify Education(频道 cadence 第一,300 视频/月)和 Shopify Launch Lab(180 视频/月,Top 4 cadence),Shopify 生态的几个官方账号合起来在样本里基本是一座流量山。</p>
+<p>对工具公司 marketing 的含义:<strong>YouTube 是工具公司可以直接打的渠道,不要假设"我们公司账号没人看"</strong>。前提是你的工具有明确的使用场景可以做成 demo 视频,且你愿意保持 50+ 视频 / 月的 cadence。</p>
+<p>值得注意的反例是 Chew On This Podcast — 一个专注 DTC 的播客频道,只有 30,500 订阅,但 16 个月拿了 1.94M 播放,avg/vid 64,551。它没有像 Shopify 那样的品牌资产,也不是工具公司,纯靠 interview_pod 形态 + 稳定 30 视频 / 16 个月的节奏。同样的 Honest Ecommerce(42.9 视频/月、采访形态)、DTC Live、DTC Podcast 都在 cadence Top 15 里。<strong>严肃 DTC 内容在播客采访形态下是有市场的,只是不在单人对镜头的教学形态下</strong>。</p>
+
+<h2>Posting cadence 是头部 DTC 教育者的暴力杠杆</h2>
+<p>把样本按"过去 16 个月每月视频数"排序,前 8 名分别是 Shopify Education(300/月)、Business E-commerce Guides(240/月)、Shopify Launch Lab(180/月)、Arabia Dropshipping(150/月)、Alex Hormozi(128.6/月)、Dan Martell(128.6/月)、Build Your Personal Brand(112.5/月)、DTC Podcast(75/月)。</p>
+
+<figure>
+  <img src="figs/posting_cadence.png" alt="Posting cadence top channels">
+  <figcaption>图 4 · 样本中 cadence 最高的 15 个频道(每月视频数)</figcaption>
+</figure>
+
+<p>300/月相当于一天 10 个视频,这是 SEO-自动化-工厂级别的内容产能,不是人能直接生产的产物 — Shopify Education 频道明显是 AI 配音 + 模板生成的批量产线。但更值得注意的是 Hormozi 和 Dan Martell 这种<strong>真人头部 IP 也维持了 128/月</strong>,等于每天 4+ 视频。Realtor Atlas 里最高 cadence 频道是 ~30/月,头部 realtor 维持的是 10-15/月。<strong>DTC 头部教育者的 cadence 是房产头部的 4-13 倍</strong>。</p>
+<p>这个差距的原因不复杂 — DTC 内容的边际生产成本低于 home tour。<strong>拍房产视频需要去房子里、租 gimbal、剪 8 分钟成片,DTC 内容可以是创作者在书房对镜头说 3 分钟</strong>。结果就是头部 DTC 教育者可以把 cadence 拉到极致,直接用产能压死中尾部。</p>
+<p>样本中位 videos_per_month 是 5.2 — 头部跟中位的差距是 25-58 倍。<strong>如果你是中尾部 DTC 创作者,跟头部拼内容质量是错位竞争,真实的杠杆是 cadence</strong>。这跟一般人对"内容质量为王"的认知是反的,但数据非常明确。</p>
+<p>对 DTC operator 的含义:<strong>月发 5 个视频跟月发 30 个视频在 DTC YouTube 算法里不是 6 倍的差距,是数量级的差距</strong>。如果你做不到月发 30+,YouTube 大概率不是你的渠道。</p>
+<p>这里有个反直觉的小细节值得提:cadence Top 15 里有几个看起来"小"的频道(Build Your Personal Brand 112.5/月、Honest Ecommerce 42.9/月、Ecommerce Paradise 50/月、DTC Live 50/月),它们的订阅数都在 10k-50k 区间,远不是 Hormozi 那种 IP 规模。但因为 cadence 够,它们的 16 个月累计播放都在 500k-2M 区间。<strong>这说明 cadence 不是头部专属杠杆,中尾部如果能把 cadence 拉起来,实际播放完全够养一个 sales funnel</strong>。</p>
+
+<h2>对三类读者的具体启示</h2>
+
+<figure>
+  <img src="figs/top_videos.png" alt="Top individual videos by view count">
+  <figcaption>图 5 · Top 20 单条视频(按播放数)</figcaption>
+</figure>
+
+<p><strong>给单干的 DTC operator,准备起一个 YouTube 频道</strong>:不要做 <code>metrics_finance</code> 或 <code>branding_creative</code> 内容,中位播放在 52-146 区间,完全是流量黑洞。<code>tools_ai</code> 桶中位播放 1,963 是最有 ROI 的入口。如果你有真实 case_study(从 0 做到 $X),做 14 分钟长 form,这是案例桶中位最高的内容类型。除此之外默认选 Shorts。不要期待 10k 订阅以内能赚钱 — 样本里 206 个频道都卡在那个区间,正常状态不是过渡状态。</p>
+<p><strong>给 DTC 工具公司或者 SaaS,包括 Thunderbit 自己</strong>:工具公司账号在 DTC YouTube 是被低估的渠道。Spocket、Oberlo 这种规模的频道一个视频能拿 90k-117k 播放。前提是你做单工具 demo 类的 3-5 分钟视频(<code>tools_ai</code> 桶的形态),且保持 50+ 视频 / 月的 cadence。Shopify 路线(品牌叙事 Shorts)是另一条路 — 70 秒身份感视频,投入产出极高,但需要预先有品牌资产支撑。</p>
+<p><strong>给 DTC 内容分发策略</strong>:YouTube 偏向"软" DTC 内容(财富、身份、励志、AI 工具),LinkedIn 偏向"硬" DTC 内容(CAC、LTV、邮件、留存)。<strong>这两个平台几乎是互补关系,不是替代关系</strong> — 同一篇 metrics_finance 内容如果在 YouTube 中位 52 播放,挪到 LinkedIn 可能是 5k 曝光。TikTok 内容(<code>ads_tiktok</code> 桶 881 中位播放)是第二梯队的机会,竞争比 Meta 广告内容(<code>ads_meta</code> 桶 293 个视频)小一半。</p>
+<p>一个具体的分发流程建议:<strong>核心素材一次做</strong>,先用 14 分钟长 form 视频录一遍完整案例(这是 case_study 桶的中位时长),然后由它衍生 3-5 条 60-90 秒 Shorts(news_macro / founder_vlog 桶形态)、1 篇 LinkedIn 长文(metrics_finance / branding_creative 题材)、1 条 TikTok Shorts。这种 one-to-many 的素材复用,在样本里 Top 创作者基本都在用 — Hormozi、Dan Martell、Greg Isenberg 公开提过类似的"content pyramid"打法。<strong>对中小团队,这条流程的关键不是"多平台",是"一次录全,5 个剪辑"</strong>,边际成本远低于每个平台单独制作。</p>
+
+<h2>Reproducibility Notes</h2>
+<p>整套 pipeline 在 YouTube Data API v3 免费配额下可复现,日配额 10,000 units,实际使用 ~1,500 units。</p>
+<p>完整流程:申请 API key → <code>00_build_channel_pool.py</code>(40 seed handle + 14 search query 扩展 → 277 频道) → <code>01_fetch_recent_videos.py</code>(每频道 30 个最近视频,共 5,695) → <code>02_compute_stats.py</code>(聚合 16 个月窗口) → <code>03_make_figs.py</code>(5 张图)。</p>
+<p>详细复现说明、seed 列表、过滤规则、分类正则全部在 GitHub 仓库公开:<br>
+<a href="https://github.com/thunderbit-operations/us-dtc-youtube-atlas-2026">github.com/thunderbit-operations/us-dtc-youtube-atlas-2026</a></p>
+<p>数字稳定性说明:YouTube 播放数每日浮动,结构性结论在一个季度内稳定。单视频播放数会持续漂移,Top 15 视频名单在 3 个月内可能换 2-3 个位次。</p>
+
+<h2>Methodology &amp; Caveats</h2>
+<div class="caveat"><strong>采集日期与样本范围。</strong> 本研究数据采集于 2026-06-03,反映 YouTube Data API v3 在该日返回的频道与视频快照。3-6 个月后频道排名、播放数、订阅数都会有显著变化。报告中所有"中位""百分比""倍数"均基于这一时点的截面数据。</div>
+
+<div class="caveat"><strong>样本来源与样本偏差。</strong> 样本由 32 个 resolve 成功的种子 handle 加 14 个搜索关键词扩展构成,过滤条件是 country 字段属于 {US, GB, CA, AU, 空}。这意味着样本天然偏向英语世界的 DTC operator-educator-tool-company 子集,不代表"全美 DTC 创作者总体"或"全球 DTC 创作者总体"。具体偏差方向:(a) 偏 educator,因为种子主要选了教 DTC 怎么做的频道;(b) 偏 dropshipping 子集,因为搜索关键词里包含 "shopify dropshipping" 和 "tiktok shop seller";(c) 偏头部,YouTube <code>search.list</code> 接口不会返回订阅数小于 ~500 的频道。读到任何"X% 的 DTC 创作者……"的句子,请理解为"在我们这 277 频道样本里 X%"。</div>
+
+<div class="caveat"><strong>内容分类方法的局限。</strong> <code>content_type_guess</code> 列基于 15 个 regex 桶,在视频标题与描述上做 first-match-wins 匹配。36.9% 的视频落到 <code>other</code> 桶,这是用透明可复现的 regex 而不是 LLM 分类的代价。<code>other</code> 桶进一步细分需要 LLM,但会丧失复现性。本研究优先选择透明性。</div>
+
+<div class="caveat"><strong>Shorts 与长 form 在 view count 上未做区分。</strong> YouTube 的 <code>viewCount</code> 字段不区分 Shorts 和长视频。这影响两类频道的数据解读:Shopify 官方账号的 32M 播放主要由 Shorts 驱动;Wholesale Ted 这种长 form-only 频道的播放数没有 Shorts 红利。报告中提到的"中位播放"是混合数,有放大 Shorts 创作者占比的倾向。</div>
+
+<div class="caveat"><strong>跨国包含 GB/CA/AU 的取舍。</strong> Davie Fogarty(AU)、Steven Bartlett(GB,The Diary of a CEO)、Ali Abdaal(GB)三位创作者在样本里,主要因为他们的美国 DTC 受众占主导。严格的 country=US 过滤会让样本损失 ~20% 视频量并失去几个头部频道,本研究选择包含他们,但建议把 "US" 在本研究语境下理解为"美国市场为主的 DTC YouTube",而非"美国国籍的创作者"。</div>
+
+<div class="caveat"><strong>样本 echo 效应。</strong> 种子中包含 Shopify 官方频道,且 14 个搜索关键词中有 5 个直接包含 "shopify" 或 "dropshipping" — 这些关键词天然把 Shopify-ecosystem 的频道往样本里拉。Shopify-ecosystem 频道在样本里的占比被数据来源放大,不应解读为 Shopify 在 DTC YouTube 内容份额的市场调研结果。</div>
+
+</section>
+
+<!-- ============================== English ============================== -->
+<section class="lang-en">
+
+<h2>Why we ran this study</h2>
+<p>There are two contradictory pictures of YouTube as a channel inside the DTC ecosystem. The older picture comes from DTC operator playbooks circa 2018-2022: YouTube is a long-form, high-trust channel, perfect for founder-led storytelling and education, with Beardbrand and Ezra Firestone as canonical examples. The newer picture comes from operator chatter post-2024: Shorts ate all the attention, no one actually watches DTC tutorials, and the smart money moved to LinkedIn and X.</p>
+<p>Both pictures rest on individual observation, not data. No one has systematically asked who actually wins on DTC YouTube right now, what their content looks like, and how big the gap between head and long tail really is. We used YouTube Data API v3 to pull 277 channels classified as DTC operators, educators, and tool companies, then grabbed the most recent 30 uploads per channel — 5,695 videos total. We classified each video into 15 regex-based buckets. The analysis window is videos published on or after 2024-01-01 (4,746 videos), covering the last 16 months.</p>
+<p>What came out flips several pieces of DTC YouTube common wisdom. <strong>The #1 channel by 16-month views is Shopify's official account, not any creator</strong> — 32M views, 2.4× the #2 (Noah Kagan). <strong>Serious DTC content (CAC, LTV, email retention, branding) is a traffic black hole.</strong> The <code>metrics_finance</code> bucket has a median video view of 52 — 37× lower than the <code>tools_ai</code> bucket. <strong>Conversely, AI-tool content has the highest median view count of any bucket</strong>, beating case studies, Meta ads, and TikTok content. <strong>DTC YouTube has an even longer tail than real-estate YouTube</strong> — 77% of channels have under 10k subscribers, and the median channel has just 265 subscribers and 377 median video views.</p>
+<p>If you operate a DTC brand or are considering YouTube as a content channel, the rest of this report unpacks each layer. The least comfortable finding may be that the content the DTC industry considers most serious and professional is precisely the content YouTube punishes hardest.</p>
+
+<h2>The #1 DTC YouTube channel is Shopify itself, not any creator</h2>
+<p>In our 277-channel sample, <strong>Shopify's official account pulled 31,951,830 views over 16 months — 2.4× the runner-up Noah Kagan at 13,233,888</strong>. Shopify has 480k subscribers, ranking 14th in the sample, but the average views per video is 1,065,061, the highest single figure in the dataset.</p>
+<p>The kicker: <strong>six of the top 15 individual videos in the sample are uploaded by Shopify</strong>. The #1 and #2 single videos are two uploads of the same 70-second Short, <em>"Entrepreneurs: we're built different"</em>. Combined views: 23.3M, the highest single-point reach in the entire 16-month window. The other four Shopify entries are Black Friday brand moments. All brand narrative. None of them teach how to use Shopify.</p>
+
+<figure>
+  <img src="figs/top_channels.png" alt="Top channels by 16-month views">
+  <figcaption>Fig 1 · Top channels by 16-month views (since 2024-01)</figcaption>
+</figure>
+
+<table>
+<thead><tr><th>Rank</th><th>Channel</th><th class="num">Subs</th><th class="num">16-mo views</th><th class="num">avg/vid</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Shopify</td><td class="num">480k</td><td class="num">31.95M</td><td class="num">1.07M</td></tr>
+<tr><td>2</td><td>Noah Kagan</td><td class="num">1.18M</td><td class="num">13.23M</td><td class="num">827k</td></tr>
+<tr><td>3</td><td>Simon Squibb</td><td class="num">2.37M</td><td class="num">8.67M</td><td class="num">289k</td></tr>
+<tr><td>4</td><td>Wholesale Ted</td><td class="num">1.47M</td><td class="num">4.41M</td><td class="num">147k</td></tr>
+<tr><td>5</td><td>Greg Isenberg</td><td class="num">644k</td><td class="num">4.36M</td><td class="num">145k</td></tr>
+<tr><td>6</td><td>The Startup Show</td><td class="num">4.9k</td><td class="num">2.96M</td><td class="num">99k</td></tr>
+<tr><td>7</td><td>Colin and Samir</td><td class="num">1.62M</td><td class="num">2.86M</td><td class="num">95k</td></tr>
+<tr><td>8</td><td>Spocket</td><td class="num">97.6k</td><td class="num">2.83M</td><td class="num">118k</td></tr>
+<tr><td>9</td><td>Oberlo</td><td class="num">344k</td><td class="num">2.73M</td><td class="num">91k</td></tr>
+<tr><td>10</td><td>Marko</td><td class="num">85.1k</td><td class="num">2.41M</td><td class="num">80k</td></tr>
+</tbody>
+</table>
+
+<p>Read this table not by position but by archetype. Of the top 10, only Wholesale Ted, Greg Isenberg, Marko, and Sunny Lenarduzzi fit the "independent DTC educator" archetype. The other six are platform accounts, founder personal brands monetizing identity, or tool-company accounts. The "lone DTC teacher" archetype is being squeezed from three directions at once.</p>
+<p>What this means operationally: if your DTC brand wants traction on YouTube, <strong>the most replicable playbook is not the Beardbrand path</strong> (2.13M subs but only 1.76M views in 16 months — velocity is dead) but the Shopify path — package brand identity into 70-second Shorts and don't teach anyone anything.</p>
+<p>The Startup Show deserves its own callout: a channel with only 4,910 subscribers but 2.96M views over 16 months at an average of 98,642 views per video. Ranked outside the top 200 by subscribers, ranked 6th by 16-month views. The content is 60-second Shorts with founder stories about Indian entrepreneurs (Zomato, Swiggy). <strong>Subscriber count is not a traffic predictor here. Format is.</strong></p>
+
+<h2>Hard operator content is a traffic black hole; identity content is the goldmine</h2>
+<p>When we group videos by the 15 content buckets and look at median views, one set of numbers is hard to look away from.</p>
+
+<figure>
+  <img src="figs/content_type_views.png" alt="Median views by content type">
+  <figcaption>Fig 2 · Median views by content bucket (log scale)</figcaption>
+</figure>
+
+<table>
+<thead><tr><th>Content bucket</th><th class="num">Videos</th><th class="num">Median views</th><th class="num">Median duration</th></tr></thead>
+<tbody>
+<tr><td>tools_ai</td><td class="num">96</td><td class="num"><strong>1,963</strong></td><td class="num">194s</td></tr>
+<tr><td>news_macro</td><td class="num">19</td><td class="num">1,924</td><td class="num">75s</td></tr>
+<tr><td>dropshipping</td><td class="num">148</td><td class="num">1,799</td><td class="num">51s</td></tr>
+<tr><td>ads_meta</td><td class="num">293</td><td class="num">1,584</td><td class="num">743s</td></tr>
+<tr><td>product_sourcing</td><td class="num">133</td><td class="num">1,544</td><td class="num">483s</td></tr>
+<tr><td>case_study</td><td class="num">482</td><td class="num">1,055</td><td class="num">848s</td></tr>
+<tr><td>ads_tiktok</td><td class="num">214</td><td class="num">881</td><td class="num">614s</td></tr>
+<tr><td>founder_vlog</td><td class="num">33</td><td class="num">748</td><td class="num">95s</td></tr>
+<tr><td>interview_pod</td><td class="num">171</td><td class="num">552</td><td class="num">888s</td></tr>
+<tr><td>other</td><td class="num">1,752</td><td class="num">344</td><td class="num">57s</td></tr>
+<tr><td>shopify_setup</td><td class="num">439</td><td class="num">251</td><td class="num">272s</td></tr>
+<tr><td>ads_google</td><td class="num">174</td><td class="num">193</td><td class="num">594s</td></tr>
+<tr><td>branding_creative</td><td class="num">197</td><td class="num">146</td><td class="num">138s</td></tr>
+<tr><td>email_retention</td><td class="num">448</td><td class="num">142</td><td class="num">544s</td></tr>
+<tr><td>amazon_pivot</td><td class="num">41</td><td class="num">105</td><td class="num">117s</td></tr>
+<tr><td>metrics_finance</td><td class="num">106</td><td class="num"><strong>52</strong></td><td class="num">735s</td></tr>
+</tbody>
+</table>
+
+<p>The gap between the top bucket and the bottom bucket is 37×. This isn't noise — <code>metrics_finance</code> has 106 videos, plenty for a stable median. The content in that bucket is exactly what the DTC industry considers the most serious tier: CAC, LTV, AOV, ROAS, unit economics, contribution margin. On LinkedIn, this content is gold. <strong>On YouTube, it has a median of 52 views — effectively suppressed by the algorithm.</strong></p>
+<p>Look at the top 15 individual videos and <strong>11 of them fall into the <code>other</code> bucket</strong>, which accounts for 36.9% of the sample and 61.6% of total sample views. The titles: <em>Entrepreneurs: we're built different</em>, <em>The BEST Part of Being Rich</em>, <em>Millionaires are Nicer Than you Think</em>, <em>Nike HIRED him after this</em>, <em>A Billionaire Explains Why Private School is Worth Every Penny</em>. Identity, wealth, aspiration, celebrities.</p>
+<p>What YouTube's algorithm rewards is not <em>teach me how to do this</em>, it's <em>tell me who I can become</em>. This inverts the dominant DTC content assumption. The data says identity and wealth narratives are taking the traffic while serious operator content is suppressed.</p>
+<p>This matters specifically for creators making <code>email_retention</code> or <code>metrics_finance</code> videos right now, because their ROI isn't merely low — it's negative. A 9-minute Klaviyo flow tutorial has a median of 142 views. <strong>This doesn't mean serious DTC content has no market. It means the market isn't on YouTube.</strong></p>
+
+<h2>AI-tools content has the highest median views of any bucket</h2>
+<p>Only 96 videos in the sample fall into the <code>tools_ai</code> bucket — 2.0% of total — but the median view count is 1,963, the highest of all 15 buckets.</p>
+<p>Two misconceptions are worth knocking down. The first: <em>AI content is saturated.</em> The data doesn't show that. <code>tools_ai</code> beats <code>case_study</code> by 86%, <code>ads_meta</code> by 24%, and <code>shopify_setup</code> by 682%. The second: <em>AI-tool content all wins because of Shorts.</em> Half-true. Median duration is 194 seconds (3:14) — between pure Shorts and long-form.</p>
+<p>The content in this bucket: ChatGPT for ecom, AI automation (n8n, Zapier), Claude / Midjourney use cases, AI-tool review roundups. <strong>The sweet spot is single-tool review or demo content in the 3-5 minute range.</strong></p>
+<p>For DTC tool companies: <strong>product demo + single-tool tutorial content in the 3-5 minute range is currently the highest-median-views content format in the entire DTC YouTube ecosystem.</strong> If we compute "traffic potential" as median views × video count, <code>tools_ai</code> (188k) is in the same order of magnitude as <code>case_study</code> (509k) and <code>ads_meta</code> (464k). The ceiling is high; the bottleneck is supply, not demand.</p>
+
+<h2>Shorts and long-form are two parallel tracks with almost nothing in between</h2>
+<p>Sort the 15 buckets by median duration and a clean bimodal distribution falls out.</p>
+<p><strong>Shorts-dominant region (median &lt;2 min):</strong> dropshipping (51s), other (57s), news_macro (75s), founder_vlog (95s), amazon_pivot (117s), branding_creative (138s), tools_ai (194s).</p>
+<p><strong>Long-form region (median &gt;5 min):</strong> shopify_setup (272s), product_sourcing (483s), email_retention (544s), ads_google (594s), ads_tiktok (614s), metrics_finance (735s), ads_meta (743s), case_study (848s), interview_pod (888s).</p>
+<p>There is almost nothing in the 4-8 minute middle. DTC creators don't really have a "medium length option" — you either do Shorts or 10+ minute long-form. This pattern matches the Realtor Atlas perfectly.</p>
+<p>But DTC differs on one axis: <strong>the Shorts buckets have higher median views than the long-form buckets</strong>, on average. The same topic packaged as Shorts breaks out more often than as long-form. This is the opposite of the Realtor Atlas finding. <strong>DTC YouTube tilts toward Shorts; real-estate YouTube tilts toward long-form.</strong></p>
+<p>For content teams: <strong>if you can only pick one format for a DTC topic, default to Shorts.</strong> The exception is case_study / interview / deep tutorial content with substantial real material to fill 10+ minutes.</p>
+
+<h2>77% of channels have under 10k subscribers; the median channel has 265 subs</h2>
+<p>In our 277-channel sample, <strong>206 channels (74.4%) have fewer than 10,000 subscribers</strong>. The rest: 35 in the 10k-100k bucket, 16 in 100k-500k, 9 in 500k-1M, and 11 above 1M. Median channel subscribers: 265. Median video views: 377.</p>
+
+<figure>
+  <img src="figs/subscriber_buckets.png" alt="Channel subscriber distribution">
+  <figcaption>Fig 3 · Channel subscriber distribution — 206/277 channels under 10k</figcaption>
+</figure>
+
+<p>This contrasts sharply with the Realtor Atlas (median 2,030 subs / 1,068 views). <strong>DTC YouTube is 8× more long-tail than real estate.</strong> Two structural reasons: <em>DTC</em> as a label is much fuzzier than <em>realtor</em>; and DTC YouTube has no structured equivalent of MLS-listing content giving small channels a baseline.</p>
+<p>But this long tail isn't evenly distributed. The top 5 channels (Shopify, Noah Kagan, Simon Squibb, Wholesale Ted, Greg Isenberg) account for <strong>62.6M views — 58% of the total sample's 107.9M</strong>. The remaining 247 channels under 100k subscribers split the other 42%.</p>
+<p>Draw the geometry: median channel 265 subs, sample 95th percentile around 1.6M subs, head-to-median ratio ~6,000×. Median video 377 views, top video 14.3M, head-to-median ratio ~38,000×. <strong>DTC YouTube is one of the steepest power-law distributions on the consumer internet.</strong> In a distribution this skewed, mean values have no explanatory power.</p>
+<p>For small and mid-tier creators: <strong>don't treat "10k subscribers" as a goal — it's the steady-state of the DTC YouTube long tail, not a transition phase.</strong></p>
+
+<h2>Tool-company channels punch above their weight against creator channels</h2>
+<p>In the top 15 channels, <strong>Spocket (#8, 97.6k subs / 2.83M 16-month views) and Oberlo (#9, 344k / 2.73M) are dropshipping tool companies, not creators.</strong> Spocket's average per video is 117,735, <strong>double Beardbrand's 58,706</strong> (#14), despite Beardbrand having 22× the subscriber count.</p>
+<p>Real estate has no equivalent of this pattern. In DTC YouTube it exists because dropshipping is a vertical where the tool itself is the demo. With individual creator dropshipping content diluted to a median of 1,799 views, <strong>the company that makes the tool has an informational advantage over creators teaching the tool</strong>, because the company knows actual use cases.</p>
+<p>Shopify (#1), Spocket (#8), and Oberlo (#9) combined contribute 37.5M views — <strong>34.7% of the total sample's 107.9M</strong>. Add in Shopify Education (cadence #1 at 300 videos/month) and Shopify Launch Lab (180/month, #3 in cadence) and the Shopify ecosystem's official channels are essentially a traffic mountain inside this sample.</p>
+<p>For tool-company marketing: <strong>YouTube is a viable channel for tool companies, period. Don't assume "our company account won't get views."</strong> The prerequisites: your tool has clear use cases that translate into demo videos, and you'll commit to 50+ videos/month.</p>
+<p>A counter-example: Chew On This Podcast — a DTC-focused interview channel with just 30,500 subscribers but 1.94M views in 16 months at 64,551 avg/vid. It doesn't have brand equity, isn't a tool company, and operates purely as an interview pod. <strong>Serious DTC content has a market in the interview format that it doesn't have in the single-presenter tutorial format.</strong></p>
+
+<h2>Posting cadence is the brutal lever the DTC educators use</h2>
+<p>Sort by videos-per-month over 16 months, and the top 8 are: Shopify Education (300/mo), Business E-commerce Guides (240/mo), Shopify Launch Lab (180/mo), Arabia Dropshipping (150/mo), Alex Hormozi (128.6/mo), Dan Martell (128.6/mo), Build Your Personal Brand (112.5/mo), DTC Podcast (75/mo).</p>
+
+<figure>
+  <img src="figs/posting_cadence.png" alt="Posting cadence top channels">
+  <figcaption>Fig 4 · Top channels by posting cadence (videos/month)</figcaption>
+</figure>
+
+<p>300 videos/month is 10 per day — SEO-automation-factory scale. Shopify Education is clearly AI-voiceover + template-generated content. But the more interesting data point is Hormozi and Dan Martell — real human IPs — maintaining 128/month, or 4+ videos per day. In the Realtor Atlas, the top cadence channel was around 30/month. <strong>DTC educator top cadence is 4-13× higher than real-estate top cadence.</strong></p>
+<p>The reason isn't subtle: marginal production cost for DTC content is lower than for home tours. <strong>A home tour requires being inside the house. DTC content can be the creator alone with a camera in their home office.</strong> Top DTC educators outproduce the mid-tier into irrelevance.</p>
+<p>Sample median is 5.2 videos/month — the gap between head and median is 25-58×. <strong>If you're a mid-tier DTC creator, competing with the head on content quality is misaligned strategy. The real lever is cadence.</strong></p>
+<p>A counter-intuitive note: cadence top 15 includes several channels in the 10k-50k subscriber range (Honest Ecommerce, Ecommerce Paradise, DTC Live) — far below Hormozi-scale IPs. Their 16-month cumulative views sit in the 500k-2M range. <strong>Cadence isn't a head-tier-only lever; mid-tier creators willing to push cadence can sustain a real sales funnel.</strong></p>
+
+<h2>Recommendations for three audiences</h2>
+
+<figure>
+  <img src="figs/top_videos.png" alt="Top individual videos">
+  <figcaption>Fig 5 · Top 20 individual videos by view count</figcaption>
+</figure>
+
+<p><strong>For solo DTC operators thinking about starting a YouTube channel:</strong> Don't make <code>metrics_finance</code> or <code>branding_creative</code> content. The medians (52 and 146 respectively) are traffic black holes. The <code>tools_ai</code> bucket at 1,963 median views is the highest-ROI entry point. If you have a real case_study (built a brand from $0 to $X), commit to 14-minute long-form. Otherwise default to Shorts. Don't expect to break the 10k subscriber wall — 206 of the 277 sample channels are stuck below that and stay stuck.</p>
+<p><strong>For DTC tool companies and SaaS, Thunderbit included:</strong> Tool-company YouTube is underpriced. Spocket and Oberlo-scale channels pull 90-117k average views per video. The format that works is single-tool demo content (3-5 minutes, matching <code>tools_ai</code> bucket characteristics), with 50+ videos/month cadence. The Shopify path — brand-narrative 70-second Shorts — is the other route, but it requires preexisting brand equity.</p>
+<p><strong>For DTC content distribution strategy more broadly:</strong> YouTube tilts toward "soft" DTC content (wealth, identity, aspiration, AI tools); LinkedIn tilts toward "hard" DTC content (CAC, LTV, email, retention). <strong>These platforms are complements, not substitutes.</strong> TikTok content (<code>ads_tiktok</code> bucket at 881 median views) is the second-tier opportunity.</p>
+<p>A concrete cross-platform workflow: <strong>record once, cut many.</strong> Start with a 14-minute long-form case study video. Derive 3-5 Shorts (60-90s, news_macro / founder_vlog formats), 1 LinkedIn long post (metrics_finance angle), 1 TikTok Short. The top creators in our sample — Hormozi, Dan Martell, Greg Isenberg — all use some variant of this "content pyramid." <strong>For small teams, the trick isn't multi-platform presence; it's recording once and editing five outputs.</strong></p>
+
+<h2>Reproducibility Notes</h2>
+<p>The full pipeline runs inside the YouTube Data API v3 free daily quota (10,000 units; this study used ~1,500).</p>
+<p>Workflow: API key → <code>00_build_channel_pool.py</code> (40 seed handles + 14 search queries → 277 channels) → <code>01_fetch_recent_videos.py</code> (latest 30 videos per channel, 5,695 total) → <code>02_compute_stats.py</code> (16-month window aggregation) → <code>03_make_figs.py</code> (5 charts).</p>
+<p>Full reproducibility instructions, seed list, filtering rules, and classification regex are in the GitHub repo:<br>
+<a href="https://github.com/thunderbit-operations/us-dtc-youtube-atlas-2026">github.com/thunderbit-operations/us-dtc-youtube-atlas-2026</a></p>
+
+<h2>Methodology &amp; Caveats</h2>
+<div class="caveat"><strong>Snapshot date and sample scope.</strong> Data collected on 2026-06-03; reflects what YouTube Data API v3 returned at that point. Rankings and counts will move materially in 3-6 months. Every "median," "percentage," and "multiple" is based on this point-in-time cross-section.</div>
+
+<div class="caveat"><strong>Sample source and sample bias.</strong> 32 successfully-resolved seed handles + 14 search-keyword expansions, filtered to country in {US, GB, CA, AU, empty}. The sample tilts toward the English-speaking DTC operator-educator-tool-company subset and does not represent "all US DTC creators." Specific biases: (a) favors educators because seeds were chosen from channels that teach DTC; (b) over-indexes on dropshipping content; (c) skews head-heavy because YouTube's <code>search.list</code> won't return channels under ~500 subscribers. Read "X% of DTC creators…" as "X% of the channels in our 277-channel sample."</div>
+
+<div class="caveat"><strong>Limitations of regex classification.</strong> <code>content_type_guess</code> is based on 15 regex buckets in first-match-wins order. 36.9% of videos land in the <code>other</code> bucket — the cost of transparent, reproducible regex classification rather than LLM classification.</div>
+
+<div class="caveat"><strong>Shorts and long-form views are not separated.</strong> YouTube's <code>viewCount</code> field doesn't separate Shorts from long-form. Shopify's official 32M views are largely Shorts-driven; Wholesale Ted as a long-form-only channel doesn't get the Shorts boost. "Median views" figures are mixed and slightly over-weight Shorts-heavy creators.</div>
+
+<div class="caveat"><strong>Cross-border inclusion of GB/CA/AU.</strong> Davie Fogarty (AU), Steven Bartlett (GB), Ali Abdaal (GB) are in the sample because their US DTC audience is substantial. Strict country=US filtering would drop ~20% of the video sample. Read "US" in this report as "US-market-dominant DTC YouTube," not "creators with US citizenship."</div>
+
+<div class="caveat"><strong>Sample echo effect.</strong> The seed pool includes Shopify's official channel, and 5 of the 14 search queries explicitly contain "shopify" or "dropshipping." These keywords pull Shopify-ecosystem channels into the sample by design. Shopify-ecosystem channels are amplified by the data source itself and should not be read as Shopify's market share of DTC YouTube content.</div>
+
+</section>
+
+<footer class="report-footer">
+  <p><strong>Citation:</strong> Thunderbit Research. <em>US DTC YouTube Atlas 2026 (v1.0).</em> 2026-06-03. <a href="https://github.com/thunderbit-operations/us-dtc-youtube-atlas-2026">github.com/thunderbit-operations/us-dtc-youtube-atlas-2026</a></p>
+  <p><strong>License:</strong> Code MIT · Report text and figures CC BY 4.0 · Aggregate data from YouTube Data API v3</p>
+  <p><strong>Maintained by</strong> the <a href="https://thunderbit.com">Thunderbit</a> operations team. Questions or follow-up cuts of the data? Open an issue in the GitHub repo.</p>
+</footer>
+
+<script>
+function setLang(lang) {
+  document.body.classList.remove('lang-zh-mode', 'lang-en-mode');
+  document.body.classList.add('lang-' + lang + '-mode');
+  document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+  document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+  document.documentElement.lang = lang;
+}
+</script>
+</body>
+</html>

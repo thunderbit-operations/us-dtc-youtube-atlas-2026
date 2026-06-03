@@ -1,0 +1,621 @@
+{
+  "_meta": {
+    "source": "YouTube Data API v3 · US-tagged + RE-keyword filtered channels",
+    "snapshot_date": "2026-05-12",
+    "video_date_range": "≥ 2024-01-01 (last ~16 months)",
+    "channel_pool_size": 277,
+    "videos_collected": 4746,
+    "total_views_in_sample": 107926132,
+    "total_subscribers_in_sample": 41395565
+  },
+  "median_channel_subscribers": 265,
+  "median_video_views": 377,
+  "subscriber_buckets": {
+    "<10k": 206,
+    "10k-100k": 35,
+    "100k-500k": 16,
+    "500k-1M": 9,
+    ">1M": 11
+  },
+  "median_videos_per_channel_in_window": 30,
+  "median_videos_per_month": 5.2,
+  "content_type_distribution": {
+    "other": {
+      "count": 1752,
+      "total_views": 66498489,
+      "pct_of_videos": 36.9,
+      "pct_of_views": 61.6,
+      "avg_views": 37955,
+      "median_views": 344
+    },
+    "case_study": {
+      "count": 482,
+      "total_views": 12457688,
+      "pct_of_videos": 10.2,
+      "pct_of_views": 11.5,
+      "avg_views": 25845,
+      "median_views": 1055
+    },
+    "founder_vlog": {
+      "count": 33,
+      "total_views": 244151,
+      "pct_of_videos": 0.7,
+      "pct_of_views": 0.2,
+      "avg_views": 7398,
+      "median_views": 748
+    },
+    "dropshipping": {
+      "count": 148,
+      "total_views": 5728380,
+      "pct_of_videos": 3.1,
+      "pct_of_views": 5.3,
+      "avg_views": 38705,
+      "median_views": 1799
+    },
+    "tools_ai": {
+      "count": 96,
+      "total_views": 4131532,
+      "pct_of_videos": 2.0,
+      "pct_of_views": 3.8,
+      "avg_views": 43036,
+      "median_views": 1963
+    },
+    "branding_creative": {
+      "count": 197,
+      "total_views": 1843763,
+      "pct_of_videos": 4.2,
+      "pct_of_views": 1.7,
+      "avg_views": 9359,
+      "median_views": 146
+    },
+    "interview_pod": {
+      "count": 171,
+      "total_views": 4332360,
+      "pct_of_videos": 3.6,
+      "pct_of_views": 4.0,
+      "avg_views": 25335,
+      "median_views": 552
+    },
+    "product_sourcing": {
+      "count": 133,
+      "total_views": 1992347,
+      "pct_of_videos": 2.8,
+      "pct_of_views": 1.8,
+      "avg_views": 14980,
+      "median_views": 1544
+    },
+    "shopify_setup": {
+      "count": 439,
+      "total_views": 2596074,
+      "pct_of_videos": 9.2,
+      "pct_of_views": 2.4,
+      "avg_views": 5913,
+      "median_views": 251
+    },
+    "ads_tiktok": {
+      "count": 214,
+      "total_views": 3594730,
+      "pct_of_videos": 4.5,
+      "pct_of_views": 3.3,
+      "avg_views": 16797,
+      "median_views": 881
+    },
+    "email_retention": {
+      "count": 448,
+      "total_views": 1835305,
+      "pct_of_videos": 9.4,
+      "pct_of_views": 1.7,
+      "avg_views": 4096,
+      "median_views": 142
+    },
+    "ads_meta": {
+      "count": 293,
+      "total_views": 2222804,
+      "pct_of_videos": 6.2,
+      "pct_of_views": 2.1,
+      "avg_views": 7586,
+      "median_views": 1584
+    },
+    "ads_google": {
+      "count": 174,
+      "total_views": 99303,
+      "pct_of_videos": 3.7,
+      "pct_of_views": 0.1,
+      "avg_views": 570,
+      "median_views": 193
+    },
+    "metrics_finance": {
+      "count": 106,
+      "total_views": 291635,
+      "pct_of_videos": 2.2,
+      "pct_of_views": 0.3,
+      "avg_views": 2751,
+      "median_views": 52
+    },
+    "news_macro": {
+      "count": 19,
+      "total_views": 47966,
+      "pct_of_videos": 0.4,
+      "pct_of_views": 0.0,
+      "avg_views": 2524,
+      "median_views": 1924
+    },
+    "amazon_pivot": {
+      "count": 41,
+      "total_views": 9605,
+      "pct_of_videos": 0.9,
+      "pct_of_views": 0.0,
+      "avg_views": 234,
+      "median_views": 105
+    }
+  },
+  "median_duration_seconds_by_type": {
+    "other": 57,
+    "case_study": 848,
+    "founder_vlog": 95,
+    "dropshipping": 51,
+    "tools_ai": 194,
+    "branding_creative": 138,
+    "interview_pod": 888,
+    "product_sourcing": 483,
+    "shopify_setup": 272,
+    "ads_tiktok": 614,
+    "email_retention": 544,
+    "ads_meta": 743,
+    "ads_google": 594,
+    "metrics_finance": 735,
+    "news_macro": 75,
+    "amazon_pivot": 117
+  },
+  "top_channels_by_recent_views": [
+    {
+      "channel_title": "Shopify",
+      "subscribers": 480000,
+      "recent_videos_24m": 30,
+      "recent_views_24m": 31951830,
+      "avg_views_per_video": 1065061
+    },
+    {
+      "channel_title": "Noah Kagan",
+      "subscribers": 1180000,
+      "recent_videos_24m": 16,
+      "recent_views_24m": 13233888,
+      "avg_views_per_video": 827118
+    },
+    {
+      "channel_title": "Simon Squibb",
+      "subscribers": 2370000,
+      "recent_videos_24m": 30,
+      "recent_views_24m": 8671641,
+      "avg_views_per_video": 289054
+    },
+    {
+      "channel_title": "Wholesale Ted",
+      "subscribers": 1470000,
+      "recent_videos_24m": 30,
+      "recent_views_24m": 4405317,
+      "avg_views_per_video": 146843
+    },
+    {
+      "channel_title": "Greg Isenberg",
+      "subscribers": 644000,
+      "recent_videos_24m": 30,
+      "recent_views_24m": 4364592,
+      "avg_views_per_video": 145486
+    },
+    {
+      "channel_title": "The Startup Show",
+      "subscribers": 4910,
+      "recent_videos_24m": 30,
+      "recent_views_24m": 2959280,
+      "avg_views_per_video": 98642
+    },
+    {
+      "channel_title": "Colin and Samir",
+      "subscribers": 1620000,
+      "recent_videos_24m": 30,
+      "recent_views_24m": 2859324,
+      "avg_views_per_video": 95310
+    },
+    {
+      "channel_title": "Spocket - #1 Rated Shopify Dropshipping Tool",
+      "subscribers": 97600,
+      "recent_videos_24m": 24,
+      "recent_views_24m": 2825660,
+      "avg_views_per_video": 117735
+    },
+    {
+      "channel_title": "Oberlo",
+      "subscribers": 344000,
+      "recent_videos_24m": 30,
+      "recent_views_24m": 2727741,
+      "avg_views_per_video": 90924
+    },
+    {
+      "channel_title": "Marko",
+      "subscribers": 85100,
+      "recent_videos_24m": 30,
+      "recent_views_24m": 2414286,
+      "avg_views_per_video": 80476
+    },
+    {
+      "channel_title": "Sunny Lenarduzzi",
+      "subscribers": 744000,
+      "recent_videos_24m": 30,
+      "recent_views_24m": 2386122,
+      "avg_views_per_video": 79537
+    },
+    {
+      "channel_title": "Baddie In Business",
+      "subscribers": 1680000,
+      "recent_videos_24m": 30,
+      "recent_views_24m": 2327328,
+      "avg_views_per_video": 77577
+    },
+    {
+      "channel_title": "Chew On This Podcast - Digestible DTC Content",
+      "subscribers": 30500,
+      "recent_videos_24m": 30,
+      "recent_views_24m": 1936551,
+      "avg_views_per_video": 64551
+    },
+    {
+      "channel_title": "Beardbrand",
+      "subscribers": 2130000,
+      "recent_videos_24m": 30,
+      "recent_views_24m": 1761196,
+      "avg_views_per_video": 58706
+    },
+    {
+      "channel_title": "MyWifeQuitHerJob Ecommerce Channel",
+      "subscribers": 519000,
+      "recent_videos_24m": 30,
+      "recent_views_24m": 1732184,
+      "avg_views_per_video": 57739
+    },
+    {
+      "channel_title": "Ali Abdaal",
+      "subscribers": 6620000,
+      "recent_videos_24m": 30,
+      "recent_views_24m": 1530240,
+      "avg_views_per_video": 51008
+    },
+    {
+      "channel_title": "Andy Stauring",
+      "subscribers": 177000,
+      "recent_videos_24m": 30,
+      "recent_views_24m": 1480047,
+      "avg_views_per_video": 49334
+    },
+    {
+      "channel_title": "Davie Fogarty",
+      "subscribers": 906000,
+      "recent_videos_24m": 30,
+      "recent_views_24m": 1383530,
+      "avg_views_per_video": 46117
+    },
+    {
+      "channel_title": "Andrew Yu",
+      "subscribers": 79400,
+      "recent_videos_24m": 26,
+      "recent_views_24m": 1380624,
+      "avg_views_per_video": 53100
+    },
+    {
+      "channel_title": "Gymshark",
+      "subscribers": 727000,
+      "recent_videos_24m": 30,
+      "recent_views_24m": 1187422,
+      "avg_views_per_video": 39580
+    },
+    {
+      "channel_title": "Alex Hormozi",
+      "subscribers": 4240000,
+      "recent_videos_24m": 30,
+      "recent_views_24m": 1155113,
+      "avg_views_per_video": 38503
+    },
+    {
+      "channel_title": "My First Million",
+      "subscribers": 913000,
+      "recent_videos_24m": 30,
+      "recent_views_24m": 1153690,
+      "avg_views_per_video": 38456
+    },
+    {
+      "channel_title": "Dan Martell",
+      "subscribers": 2780000,
+      "recent_videos_24m": 30,
+      "recent_views_24m": 1135332,
+      "avg_views_per_video": 37844
+    },
+    {
+      "channel_title": "Elliott Prendy",
+      "subscribers": 100000,
+      "recent_videos_24m": 25,
+      "recent_views_24m": 852607,
+      "avg_views_per_video": 34104
+    },
+    {
+      "channel_title": "The Futur",
+      "subscribers": 2800000,
+      "recent_videos_24m": 30,
+      "recent_views_24m": 792263,
+      "avg_views_per_video": 26408
+    }
+  ],
+  "top_individual_videos": [
+    {
+      "channel_title": "Shopify",
+      "title": "Entrepreneurs: we're built different",
+      "views": 14332816,
+      "likes": 441,
+      "duration_sec": 70,
+      "published_at": "2025-11-21",
+      "type": "other"
+    },
+    {
+      "channel_title": "Shopify",
+      "title": "Entrepreneurs: we’re built different",
+      "views": 8984285,
+      "likes": 7673,
+      "duration_sec": 70,
+      "published_at": "2025-11-21",
+      "type": "other"
+    },
+    {
+      "channel_title": "Noah Kagan",
+      "title": "The BEST Part of Being Rich",
+      "views": 3726393,
+      "likes": 106574,
+      "duration_sec": 41,
+      "published_at": "2024-01-09",
+      "type": "other"
+    },
+    {
+      "channel_title": "Noah Kagan",
+      "title": "Millionaires are Nicer Than you Think",
+      "views": 3539390,
+      "likes": 142126,
+      "duration_sec": 43,
+      "published_at": "2024-02-25",
+      "type": "other"
+    },
+    {
+      "channel_title": "Oberlo",
+      "title": "What is dropshipping and how to start ☝️",
+      "views": 2645239,
+      "likes": 100306,
+      "duration_sec": 39,
+      "published_at": "2024-04-20",
+      "type": "dropshipping"
+    },
+    {
+      "channel_title": "The Startup Show",
+      "title": "Zomato and Swiggy are best in the world?",
+      "views": 2609307,
+      "likes": 34938,
+      "duration_sec": 61,
+      "published_at": "2026-01-25",
+      "type": "other"
+    },
+    {
+      "channel_title": "Shopify",
+      "title": "Shopify merchants ring the opening bell at Nasdaq on Black Friday",
+      "views": 2339931,
+      "likes": 2528,
+      "duration_sec": 44,
+      "published_at": "2025-11-28",
+      "type": "other"
+    },
+    {
+      "channel_title": "Simon Squibb",
+      "title": "Nike HIRED him after this… 😱",
+      "views": 2212619,
+      "likes": 68107,
+      "duration_sec": 34,
+      "published_at": "2026-05-19",
+      "type": "other"
+    },
+    {
+      "channel_title": "Shopify",
+      "title": "Shopify on Sphere in Las Vegas",
+      "views": 2144349,
+      "likes": 785,
+      "duration_sec": 62,
+      "published_at": "2025-12-03",
+      "type": "other"
+    },
+    {
+      "channel_title": "Shopify",
+      "title": "Entrepreneurs run Black Friday",
+      "views": 2025608,
+      "likes": 2383,
+      "duration_sec": 64,
+      "published_at": "2025-11-29",
+      "type": "other"
+    },
+    {
+      "channel_title": "Marko",
+      "title": "I Tried Shopify Dropshipping For 7 Days (Realistic Results)",
+      "views": 1931932,
+      "likes": 78345,
+      "duration_sec": 1261,
+      "published_at": "2024-07-23",
+      "type": "ads_tiktok"
+    },
+    {
+      "channel_title": "MyWifeQuitHerJob Ecommerce Channel",
+      "title": "Amazon Just Lost Control Of Shopping! What It Means For You",
+      "views": 1423582,
+      "likes": 20417,
+      "duration_sec": 725,
+      "published_at": "2026-04-28",
+      "type": "interview_pod"
+    },
+    {
+      "channel_title": "Shopify",
+      "title": "Real-time Black Friday sales light up world’s largest LED screen",
+      "views": 1343015,
+      "likes": 1497,
+      "duration_sec": 62,
+      "published_at": "2025-11-28",
+      "type": "other"
+    },
+    {
+      "channel_title": "Simon Squibb",
+      "title": "His colleague MISSED out… 😬",
+      "views": 1228011,
+      "likes": 37844,
+      "duration_sec": 42,
+      "published_at": "2026-05-26",
+      "type": "other"
+    },
+    {
+      "channel_title": "Noah Kagan",
+      "title": "Why Patrick Bet-David Hired Ronaldo’s Coach To Train His Son ⚽️",
+      "views": 1201737,
+      "likes": 34937,
+      "duration_sec": 34,
+      "published_at": "2024-05-09",
+      "type": "other"
+    },
+    {
+      "channel_title": "Simon Squibb",
+      "title": "I HAD to call his manager! 😡",
+      "views": 1182058,
+      "likes": 34334,
+      "duration_sec": 49,
+      "published_at": "2026-05-07",
+      "type": "other"
+    },
+    {
+      "channel_title": "Noah Kagan",
+      "title": "A Billionaire Explains Why Private School is Worth Every Penny",
+      "views": 1019699,
+      "likes": 28555,
+      "duration_sec": 43,
+      "published_at": "2024-01-18",
+      "type": "other"
+    },
+    {
+      "channel_title": "Noah Kagan",
+      "title": "How Mark Zuckerburg Became Successful",
+      "views": 968015,
+      "likes": 19571,
+      "duration_sec": 25,
+      "published_at": "2024-05-09",
+      "type": "other"
+    },
+    {
+      "channel_title": "Beardbrand",
+      "title": "Wife’s Priceless Reaction to His New Transformation Is Amazing",
+      "views": 928006,
+      "likes": 11827,
+      "duration_sec": 1619,
+      "published_at": "2025-12-13",
+      "type": "other"
+    },
+    {
+      "channel_title": "Spocket - #1 Rated Shopify Dropshipping Tool",
+      "title": "Find Millions of Verified Dropshipping Suppliers - #1 Rated Shopify Dropshipping Tool",
+      "views": 809889,
+      "likes": 0,
+      "duration_sec": 53,
+      "published_at": "2024-10-03",
+      "type": "dropshipping"
+    }
+  ],
+  "fastest_posting_channels": [
+    {
+      "channel_id": "UCEQ_kq9mkuw6xJ2sISfvp2g",
+      "channel_title": "Shopify Education",
+      "videos_per_month": 300.0,
+      "video_count": 10
+    },
+    {
+      "channel_id": "UCfY8dFiQc5m2fbJcUbdFMQw",
+      "channel_title": "Business E-commerce Guides",
+      "videos_per_month": 240.0,
+      "video_count": 8
+    },
+    {
+      "channel_id": "UCSTdd2ovrD2JQnyZ4J3qQNQ",
+      "channel_title": "Shopify Launch Lab",
+      "videos_per_month": 180.0,
+      "video_count": 30
+    },
+    {
+      "channel_id": "UCmS8ruAJtzYdXExPXDv7gBA",
+      "channel_title": "Arabia Dropshipping",
+      "videos_per_month": 150.0,
+      "video_count": 5
+    },
+    {
+      "channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "channel_title": "Alex Hormozi",
+      "videos_per_month": 128.6,
+      "video_count": 30
+    },
+    {
+      "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+      "channel_title": "Dan Martell",
+      "videos_per_month": 128.6,
+      "video_count": 30
+    },
+    {
+      "channel_id": "UCcLNgGXNRlReIm9PszDGdwQ",
+      "channel_title": "Build Your Personal Brand",
+      "videos_per_month": 112.5,
+      "video_count": 30
+    },
+    {
+      "channel_id": "UC2ZB_N0Vpg6iB5HxdxWg8gQ",
+      "channel_title": "DTC Podcast",
+      "videos_per_month": 75.0,
+      "video_count": 30
+    },
+    {
+      "channel_id": "UC3qB4xFJkl0EYoTVbhnn0OQ",
+      "channel_title": "Ac Hampton",
+      "videos_per_month": 69.2,
+      "video_count": 30
+    },
+    {
+      "channel_id": "UCl-Zrl0QhF66lu1aGXaTbfw",
+      "channel_title": "Neil Patel",
+      "videos_per_month": 52.9,
+      "video_count": 30
+    },
+    {
+      "channel_id": "UCavKhX8_uDW-o7gSGKylBvg",
+      "channel_title": "Amazon Shopify",
+      "videos_per_month": 52.5,
+      "video_count": 7
+    },
+    {
+      "channel_id": "UCaZzverdIpcFWjJicXno7DA",
+      "channel_title": "Ecommerce Paradise",
+      "videos_per_month": 50.0,
+      "video_count": 30
+    },
+    {
+      "channel_id": "UCsABrdFK1NPnwed0TU1o3IQ",
+      "channel_title": "DTC Live",
+      "videos_per_month": 50.0,
+      "video_count": 30
+    },
+    {
+      "channel_id": "UC6QEWYUXaPmGan6HAD6_i4w",
+      "channel_title": "Build My Brand Now",
+      "videos_per_month": 45.0,
+      "video_count": 12
+    },
+    {
+      "channel_id": "UCoIDYbz6QemLNgDWbj-7kTA",
+      "channel_title": "Honest Ecommerce",
+      "videos_per_month": 42.9,
+      "video_count": 30
+    }
+  ]
+}
